@@ -45,6 +45,8 @@ You can play a specific animation by adding `Mode` parameter and control the spe
 Clear-HostFancily -Mode Falling -Speed 0.5
 ```
 
+For a festive snowfall and Christmas tree, use `Clear-HostFancily -Mode Christmas`.
+
 ## Overwriting `cls` alias
 
 By adding the following code to your PowerShell profile, you can overwrite the `cls` alias with a fancy version.
