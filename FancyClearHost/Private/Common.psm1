@@ -202,7 +202,6 @@ function Play($playerClass, $speed, $debugSkipRender = $false)
 
     $playerClass::Init($windowBuffer)
 
-    $quit = $false
     while ($true)
     {
         ClearBuffer $windowBuffer
@@ -219,7 +218,6 @@ function Play($playerClass, $speed, $debugSkipRender = $false)
         if (GetKeyHold ([ConsoleKey]::Q))
         {
             $finished = $true
-            $quit = $true
         }
         $vsyncTimer.Stop()
 
