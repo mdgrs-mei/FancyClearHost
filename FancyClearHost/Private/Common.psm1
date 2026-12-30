@@ -249,11 +249,6 @@ function Play($playerClass, $speed, $debugSkipRender = $false)
 
     $playerClass::Term()
 
-    if (-not $quit)
-    {
-        Start-Sleep -Millisecond 500
-    }
-
     Clear-Host
     $host.UI.RawUI.FlushInputBuffer()
     [Console]::CursorVisible = $prevCursorVisible
