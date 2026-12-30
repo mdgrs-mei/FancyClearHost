@@ -2,6 +2,7 @@ $players = @{
     Falling = [Falling]
     Flipping = [Flipping]
     Bricks = [Bricks]
+    Christmas = [Christmas]
 }
 
 <#
@@ -35,7 +36,7 @@ function Clear-HostFancily
     param
     (
         [Parameter(ValueFromPipelineByPropertyName=$true)]
-        [ValidateSet("Falling", "Flipping", "Bricks")]
+        [ValidateSet("Falling", "Flipping", "Bricks", "Christmas")]
         [String]$Mode,
 
         [Parameter(ValueFromPipelineByPropertyName=$true)]
